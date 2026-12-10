@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AntiGem</string>
+    <string name="app_tagline">মোবাইল AI কোডিং IDE ও রাউটার</string>
+
+    <string name="nav_files">ফাইল</string>
+    <string name="nav_editor">এডিটর</string>
+    <string name="nav_agent">AI এজেন্ট</string>
+    <string name="nav_run">রান</string>
+    <string name="nav_hub">হাব</string>
+</resources>

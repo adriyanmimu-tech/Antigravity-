@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AntiGem</string>
+    <string name="app_tagline">Mobile AI IDE &amp; Multi-Provider Router</string>
+
+    <string name="nav_files">Files</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_agent">AI Agent</string>
+    <string name="nav_run">Run</string>
+    <string name="nav_hub">Hub</string>
+</resources>

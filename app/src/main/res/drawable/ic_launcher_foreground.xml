@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:pathData="M54,20 A34,34 0 1,1 53.99,20 Z"
+        android:fillColor="#0B111A"
+        android:strokeWidth="1.4"
+        android:strokeColor="#2810B981" />
+
+    <!-- Left Code Bracket '<' -->
+    <path
+        android:pathData="M43,39 L29,54 L43,69"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Right Code Bracket '>' -->
+    <path
+        android:pathData="M65,39 L79,54 L65,69"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#10B981" />
+
+    <!-- Center Faceted Gem Diamond -->
+    <path android:pathData="M54,36 L63,54 L54,72 L45,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="45"
+                android:startY="36"
+                android:endX="63"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#FF34D399" android:offset="0.0" />
+                <item android:color="#FF38BDF8" android:offset="0.55" />
+                <item android:color="#FFA78BFA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
